@@ -1,17 +1,10 @@
-Welcome to the Wordle wiki!
 
-Game rules:
+# Welcome to the Wordle wiki!
 
-Rules:
-  A random 5-letter word is selected from a word bank
-  The user will have 6 attempts to guess the word correctly
-  If the word guessed has a letter in the correct place, the letter will be presented as green
-  If the word guessed has a letter that is contained in the answer but the wrong place, the letter will be presented as yellow
-  If the letter is not contained in the answer, it will be presented as white.
+> ## Made game v1.
+>> Made a easy and basic version of game, in one file
 
-Objectives (Minimum):
-   Object-oriented
-   Class-system
-   Simple design in terminal
-   
+> ## Added Classes v2.
+>> New addition
+>> Made Classes for OOP, Game still works at a basic level
    
